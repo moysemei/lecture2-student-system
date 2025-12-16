@@ -1,0 +1,23 @@
+# Visual Studio directories
+.vs/
+Debug/
+Release/
+x64/
+x86/
+
+# Visual Studio files
+*.vcxproj.user
+*.sln.docstates
+*.suo
+*.user
+
+# Build artifacts
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.lib
+
+# Miscellaneous
+.DS_Store
+Thumbs.db
